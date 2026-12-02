@@ -1,0 +1,6 @@
+{
+  "name": "matariki.Mountain",
+  "description": "A celestial tracking and educational web application dedicated to Matariki, Māori astronomy (Kōkorangi), star clusters, and seasonal celestial events.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
